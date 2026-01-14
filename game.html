@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordena el Pensamiento - Juego de Filosofía</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Ordena el Pensamiento</h1>
+            <div class="header-info">
+                <p id="level-title">Nivel 1: Sócrates</p>
+                <div id="timer" class="timer">⏱️ 00:00</div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </header>
+
+        <main>
+            <div class="instruction-panel">
+                <p id="level-context" class="context-text"></p>
+                <p id="level-task" class="task-text"></p>
+                <p class="instruction">Arrastra y ordena las tarjetas en la secuencia correcta:</p>
+            </div>
+
+            <div class="cards-container" id="cards-container">
+                <!-- Las tarjetas se generarán dinámicamente aquí -->
+            </div>
+
+            <div class="feedback-area" id="feedback-area">
+                <!-- Mensajes de retroalimentación -->
+            </div>
+
+            <div class="controls">
+                <button id="check-btn" class="btn primary-btn">Verificar Orden</button>
+                <button id="next-btn" class="btn secondary-btn hidden">Siguiente Nivel</button>
+                <button id="retry-btn" class="btn warning-btn hidden">Reintentar</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Juego de Filosofía para Bachillerato</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
